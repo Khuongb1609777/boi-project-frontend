@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-// Deployment trigger: 2026-03-07 15:48
+// Deployment trigger: 2026-03-07 16:00
 import { Link, useNavigate, useLocation, Routes, Route } from 'react-router-dom';
 import { Search, ShoppingCart, User, Menu, X, Instagram, Facebook, Twitter, Heart, Languages } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
