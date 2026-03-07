@@ -1,0 +1,205 @@
+:root {
+  /* Cleaner & Lighter Palette */
+  --color-bg-primary: #FFFFFF;
+  /* Pure white background */
+  --color-bg-secondary: #FAFAFA;
+  --color-bg-tertiary: #FFF9FA;
+  /* Ultra soft warm hint */
+  --color-text-primary: #1A1A1A;
+  /* Almost black for perfect contrast */
+  --color-text-secondary: #5A5A5A;
+  /* Deep grey */
+
+  /* Accents */
+  --color-accent-primary: #FCA0AD;
+  /* Deeper cute pink */
+  --color-accent-light: #FDC6D0;
+  /* Soft pastel pink */
+  --color-accent-hover: #F8899A;
+  --color-accent-sale: #FF5A73;
+  --color-gold: #E5C158;
+
+  /* Shapes */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-round: 50%;
+
+  /* Borders (Removed hard lines) */
+  --border-light: transparent;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.03);
+  --shadow-hover: 0 10px 30px rgba(253, 198, 208, 0.2);
+  --shadow-deep: 0 15px 40px rgba(0, 0, 0, 0.06);
+
+  line-height: 1.6;
+  font-weight: 500;
+
+  color-scheme: light;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Quicksand', 'Nunito', -apple-system, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--color-bg-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  text-decoration: inherit;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Quicksand', sans-serif;
+  color: var(--color-text-primary);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Base Styles */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  background: none;
+}
+
+.btn-primary {
+  background-color: var(--color-accent-primary);
+  color: white;
+  padding: 0.8rem 2.2rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 15px rgba(252, 160, 173, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(252, 160, 173, 0.5);
+}
+
+.btn-outline {
+  border: 2px solid transparent;
+  background-color: white;
+  color: var(--color-accent-primary);
+  padding: 0.7rem 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-bg-tertiary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Layout Helpers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 3rem;
+  color: var(--color-text-primary);
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background-color: var(--color-accent-light);
+  border-radius: 4px;
+}
+
+/* Utilities */
+.text-sale {
+  color: var(--color-accent-sale) !important;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.page-container {
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+  animation: fadeIn 0.5s ease;
+  min-height: 60vh;
+}

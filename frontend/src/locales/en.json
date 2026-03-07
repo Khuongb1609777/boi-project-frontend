@@ -1,0 +1,72 @@
+{
+    "common": {
+        "home": "Home",
+        "shop": "Shop",
+        "story": "Story",
+        "promotions": "Promotions",
+        "policies": "Policies",
+        "contact": "Contact",
+        "cart": "Cart",
+        "orders": "Orders",
+        "search_placeholder": "Search for cute things...",
+        "loading": "Finding magic... ✨",
+        "back": "Back",
+        "view_all": "View All Products",
+        "add_to_cart": "Add to Cart",
+        "explore": "Explore",
+        "price": "Price",
+        "track_order": "Track Order",
+        "shipping_policy": "Shipping Policy",
+        "returns_exchanges": "Returns & Exchanges",
+        "faq": "FAQ"
+    },
+    "home": {
+        "hero_title": "Adorable Things for Your Daily Life.",
+        "hero_subtitle": "Discover our collection of handpicked cute accessories, stationery, and more to brighten your day.",
+        "shop_now": "Shop Collection",
+        "view_story": "Our Story",
+        "picks_title": "Sweetest Picks for You",
+        "benefits": {
+            "cute_design": "Cute Design",
+            "cute_design_text": "Carefully selected aesthetic items.",
+            "premium_quality": "Premium Quality",
+            "premium_quality_text": "Durable and beautiful materials.",
+            "fast_shipping": "Fast Shipping",
+            "fast_shipping_text": "Quick delivery to your doorstep."
+        }
+    },
+    "shop": {
+        "title": "Shop Collections",
+        "subtitle": "Find your aesthetic",
+        "search_results": "Search Results",
+        "showing_results": "Showing results for \"{{query}}\"",
+        "clear_search": "Clear Search",
+        "no_results": "Oh no! We couldn't find any cute items matching \"{{query}}\". 🥺"
+    },
+    "product": {
+        "back_to_collection": "Back to Collection",
+        "reviews": "reviews",
+        "pack_info": "Includes 1 standard set as shown.",
+        "shipping_info": "Arrives in 3-5 business days. 📦",
+        "wishlist": "Add to Wishlist",
+        "share": "Share"
+    },
+    "cart": {
+        "title": "Your Sweet Cart 🎀",
+        "empty_title": "Your cart is currently empty 🥺",
+        "empty_subtitle": "It's waiting for some cute items to fill it up!",
+        "go_shopping": "Go Shopping",
+        "summary_title": "Order Summary",
+        "subtotal": "Subtotal",
+        "shipping": "Shipping",
+        "total": "Total",
+        "checkout": "Confirm Checkout",
+        "success": "Order successful! Your order ID is: {{id}}",
+        "error": "Something went wrong with your order. Please try again."
+    },
+    "footer": {
+        "desc": "Curating the cutest accessories, stationery, and gifts to brighten your every day.",
+        "explore": "Explore",
+        "customer_care": "Customer Care"
+    }
+}

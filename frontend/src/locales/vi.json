@@ -1,0 +1,72 @@
+{
+    "common": {
+        "home": "Trang chủ",
+        "shop": "Cửa hàng",
+        "story": "Câu chuyện",
+        "promotions": "Khuyến mãi",
+        "policies": "Chính sách",
+        "contact": "Liên hệ",
+        "cart": "Giỏ hàng",
+        "orders": "Đơn hàng",
+        "search_placeholder": "Tìm kiếm đồ xinh...",
+        "loading": "Đang tìm phép màu... ✨",
+        "back": "Quay lại",
+        "view_all": "Xem tất cả sản phẩm",
+        "add_to_cart": "Thêm vào giỏ",
+        "explore": "Khám phá",
+        "price": "Giá",
+        "track_order": "Theo dõi đơn hàng",
+        "shipping_policy": "Chính sách vận chuyển",
+        "returns_exchanges": "Đổi trả & hoàn tiền",
+        "faq": "Hỏi đáp"
+    },
+    "home": {
+        "hero_title": "Những món đồ xinh xắn cho cuộc sống mỗi ngày.",
+        "hero_subtitle": "Khám phá bộ sưu tập phụ kiện, văn phòng phẩm được tuyển chọn để làm bừng sáng ngày mới của bạn.",
+        "shop_now": "Mua sắm ngay",
+        "view_story": "Về chúng tôi",
+        "picks_title": "Gợi ý ngọt ngào cho bạn",
+        "benefits": {
+            "cute_design": "Thiết kế xinh xắn",
+            "cute_design_text": "Những món đồ thẩm mỹ được chọn lọc kỹ lưỡng.",
+            "premium_quality": "Chất lượng cao cấp",
+            "premium_quality_text": "Chất liệu bền đẹp và tinh tế.",
+            "fast_shipping": "Giao hàng nhanh",
+            "fast_shipping_text": "Giao hàng nhanh chóng tận tay bạn."
+        }
+    },
+    "shop": {
+        "title": "Bộ sưu tập",
+        "subtitle": "Tìm phong cách của bạn",
+        "search_results": "Kết quả tìm kiếm",
+        "showing_results": "Đang hiển thị kết quả cho \"{{query}}\"",
+        "clear_search": "Xóa tìm kiếm",
+        "no_results": "Ôi không! Chúng mình không tìm thấy món đồ nào khớp với \"{{query}}\". 🥺"
+    },
+    "product": {
+        "back_to_collection": "Quay lại bộ sưu tập",
+        "reviews": "đánh giá",
+        "pack_info": "Bao gồm 1 bộ tiêu chuẩn như hình.",
+        "shipping_info": "Giao hàng trong 3-5 ngày làm việc. 📦",
+        "wishlist": "Thêm vào danh sách ước",
+        "share": "Chia sẻ"
+    },
+    "cart": {
+        "title": "Giỏ hàng ngọt ngào 🎀",
+        "empty_title": "Giỏ hàng hiện đang trống 🥺",
+        "empty_subtitle": "Nó đang chờ những món đồ xinh xắn lấp đầy đấy!",
+        "go_shopping": "Mua sắm ngay",
+        "summary_title": "Tóm tắt đơn hàng",
+        "subtotal": "Tạm tính",
+        "shipping": "Giao hàng",
+        "total": "Tổng cộng",
+        "checkout": "Xác nhận thanh toán",
+        "success": "Đặt hàng thành công! Mã đơn hàng của bạn là: {{id}}",
+        "error": "Đã xảy ra lỗi khi đặt hàng. Vui lòng thử lại sau."
+    },
+    "footer": {
+        "desc": "Tuyển chọn những phụ kiện, văn phòng phẩm và quà tặng xinh nhất để làm bừng sáng mỗi ngày của bạn.",
+        "explore": "Khám phá",
+        "customer_care": "Chăm sóc khách hàng"
+    }
+}
