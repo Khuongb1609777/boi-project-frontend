@@ -1,5 +1,4 @@
 {
-    "github_trigger_timestamp": "2026-03-07T15:36:27+07:00",
     "buildCommand": "CI=false npm run build",
     "outputDirectory": "frontend/dist",
     "framework": "vite",
